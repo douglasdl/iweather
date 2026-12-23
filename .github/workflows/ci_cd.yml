@@ -17,7 +17,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 22.x
+          node-version: 26.x
       
       - name: Cache node_modules
         uses: actions/cache@v4
@@ -46,7 +46,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 22.x
+          node-version: 26.x
 
       - name: Setup EAS
         uses: expo/expo-github-action@v8
@@ -66,7 +66,7 @@ jobs:
           base64 -d -i google-services.json.b64 > google-services.json
 
       - name: Verify google-services.json
-        run: cat google-services.json
+        run: jq empty google-services.json
 
       - name: Build and Submit
         run: EXPO_APPLE_APP_SPECIFIC_PASSWORD=${{ secrets.EAS_APPLE_APP_SPECIFIC_PASSWORD }} eas build --platform all --profile production --non-interactive --auto-submit-with-profile=preview --no-wait 
