@@ -37,10 +37,14 @@
         "projectId": "d22817aa-44bf-44fb-bdab-a7cf375f0651"
       }
     },
-    "runtimeVersion": "1.0.0",
+    "runtimeVersion": "2.0.0",
     "updates": {
       "url": "https://u.expo.dev/d22817aa-44bf-44fb-bdab-a7cf375f0651"
     },
-    "newArchEnabled": true
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-font",
+      "expo-status-bar"
+    ]
   }
 }

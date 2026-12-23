@@ -13,11 +13,7 @@ export default function App() {
 
   return (
     <SafeAreaProvider style={{ flex: 1 }}>
-      <StatusBar
-        translucent
-        barStyle="light-content"
-        backgroundColor="transparent"
-      />
+      <StatusBar barStyle="light-content" />
 
       <CityProvider>
         {fontsLoaded ? <Routes /> : <Loading />}
